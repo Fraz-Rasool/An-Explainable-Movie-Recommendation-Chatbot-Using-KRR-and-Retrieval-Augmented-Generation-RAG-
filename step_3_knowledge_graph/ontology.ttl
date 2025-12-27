@@ -1,0 +1,12 @@
+@prefix ex: <http://example.org/krr/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+
+# Classes
+ex:Movie rdf:type rdf:Class .
+ex:Genre rdf:type rdf:Class .
+
+# Properties
+ex:hasGenre rdf:type rdf:Property .
+ex:title rdf:type rdf:Property .
+ex:rating rdf:type rdf:Property .
+ex:release_date rdf:type rdf:Property .

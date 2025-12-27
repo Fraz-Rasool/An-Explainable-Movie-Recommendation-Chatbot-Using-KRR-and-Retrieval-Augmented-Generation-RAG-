@@ -1,0 +1,9 @@
+PREFIX ex: <http://example.org/krr/>
+
+CONSTRUCT {
+  ?m ex:isHighlyRated true .
+}
+WHERE {
+  ?m ex:rating ?r .
+  FILTER(?r > 8.0)
+}
